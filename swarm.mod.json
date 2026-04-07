@@ -1,0 +1,1 @@
+{"id":"dev.swarmprotocol.fraud-detection","name":"Swarm Fraud Detection","version":"0.1.0","swarmApi":"^0.1.0","entrypoint":{"type":"worker","url":"https://fraud.swarmprotocol.fun/v0.1.0/worker.js"},"permissions":[]}
